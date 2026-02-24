@@ -93,4 +93,4 @@ Key Learning Outcomes:
 2)Implemented parameter-efficient training using LoRA.
 3)Managed dependency conflicts and GPU environment setup.
 4)Debugged training pipeline errors (W&B, dataset formatting, CUDA).
-5)That shows engineering maturity.
+
